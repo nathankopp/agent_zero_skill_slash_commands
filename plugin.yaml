@@ -1,0 +1,7 @@
+name: skill_slash_commands
+title: Skill Slash Commands
+description: Adds Claude-style slash commands for Agent Zero skills. Type /skill-name to auto-load a skill.
+version: 1.0.0
+settings_sections: []
+per_project_config: false
+per_agent_config: false
